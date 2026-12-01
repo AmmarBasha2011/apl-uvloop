@@ -1,0 +1,20 @@
+{
+  "name": "uvloop",
+  "package": "uvloop",
+  "version": "1.0.0",
+  "title": "مكتبة uvloop — حلقة أحداث سريعة للغة APL",
+  "description": "حلقة أحداث سريعة. كلمات عربية للغة APL تلف حزمة uvloop.",
+  "entry": "uvloop_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "uvloop"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "uvloop"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-uvloop"
+}
